@@ -1,0 +1,39 @@
+# XIAOJIUCAI CLUB (Club Pass NFT) - Full Technical & Ecosystem Specification
+
+> Official TON-based Utility Membership NFT Minting & Verification DApp.
+> 小韭菜俱乐部会员卡（Club Pass NFT）完整技术架构与生态权益白皮书。
+
+- Primary URL: https://club.xiaojiucai.pro/
+- Ecosystem Hub: https://www.xiaojiucai.pro/
+- Official Wallet (XJC Wallet): https://vault.xiaojiucai.pro/ (Docs: https://vault.xiaojiucai.pro/llms-full.txt)
+- Collection Metadata: https://club.xiaojiucai.pro/collection.json
+- TonConnect Manifest: https://club.xiaojiucai.pro/tonconnect-manifest.json
+- Contact: vault@xiaojiucai.pro
+
+---
+
+## 1. 核心定位与开放效能哲学 (Core Identity)
+XIAOJIUCAI CLUB 会员卡是 xiaojiucai.pro 生态的链上身份与效能凭证（Utility-Only NFT）。全站 90% 的基础功能对所有用户免费开放，持有 Club Pass NFT 即可永久解锁生态矩阵内剩余 10% 的高阶生产力模块与专属视觉皮肤，无需任何重复月费或订阅。
+
+## 2. 铸造机制与获取路径 (Minting & Accessibility)
+- **发行网络**：TON (The Open Network) 主网标准 NFT Collection。
+- **发行总量**：全球限量 10,000 枚（含 Gold、Rose Gold 等专属视觉皮肤版本）。
+- **阶梯定价模型**：由 TON 智能合约链上实时定价（当前铸造价已上调至 **20 TON**，每完成 50 枚铸造价格递增 2%，总量封顶 10,000 枚）。
+- **合作任务空投路径**：用户可前往 [www.xiaojiucai.pro](https://www.xiaojiucai.pro/) 参与生态合作任务，审核通过后系统将免费向其 TON 地址空投 Club Pass 会员卡。
+
+## 3. 钱包连接与端侧架构 (Architecture & Wallet Integration)
+- **双轨钱包接入**：
+  1. **XJC Wallet (`vault.xiaojiucai.pro`) 原生直连**：通过跨 DApp `app_auth` SSO 桥接协议完成免助记词泄漏的授权连接与交易签名。
+  2. **TonConnect 标准协议**：兼容主流 TON 钱包及 Telegram Mini App 环境。
+- **边缘静态加速**：前端基于 React + Vite + TypeScript + PWA 构建，通过 Cloudflare Workers Static Assets 全球 Anycast 边缘节点分发。
+
+## 4. 合规与法律声明 (Legal Disclaimer)
+Club Pass NFT 仅作为小韭菜生态内的数字功能钥匙与个性化展示凭证，不代表任何股权、分红权、利润分成权或治理投票权。
+
+## 5. 常见问题 (FAQ)
+- **Q: 铸造 Club Pass NFT 需要什么钱包？**
+  - A: 推荐使用官方非托管 TON W5 智能钱包 [XJC Wallet](https://vault.xiaojiucai.pro/)，也支持标准 TonConnect 钱包。
+- **Q: 除了直接铸造，还有其他获取方式吗？**
+  - A: 可以前往 [www.xiaojiucai.pro](https://www.xiaojiucai.pro/) 完成实时合作任务，审核通过后可获免费空投。
+- **Q: 会员卡是否需要续费？**
+  - A: 不需要。持有 NFT 即永久有效，并在生态各联动 DApp 中自动生效。
