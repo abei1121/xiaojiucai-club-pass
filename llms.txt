@@ -1,18 +1,19 @@
-# XIAOJIUCAI CLUB (Club Pass NFT)
+# XIAOJIUCAI CLUB (XJC 生态通行证 · 永久会员)
 
-> Official TON-based Utility Membership NFT Minting & On-Chain Verification DApp for the xiaojiucai.pro ecosystem.
-> 小韭菜俱乐部官方 TON 链上会员卡（Club Pass NFT）铸造与权限核验 DApp。
+> Lifetime all-access membership pass for the xiaojiucai.pro ecosystem. Hold one card to unlock pro-level features across all current and future products with zero recurring subscriptions.
+> XJC 生态通行证永久会员卡：持有一张卡，即享小韭菜全矩阵现有及未来所有产品的高阶权益与专属视觉体验，无需任何重复付费订阅。
 
 - Primary URL: https://club.xiaojiucai.pro/
-- Full Technical & Minting Docs: https://club.xiaojiucai.pro/llms-full.txt
+- Full Membership Guide: https://club.xiaojiucai.pro/llms-full.txt
 - Official Ecosystem Hub: https://www.xiaojiucai.pro/
-- XJC Wallet (Non-Custodial TON W5): https://vault.xiaojiucai.pro/
+- XJC Wallet: https://vault.xiaojiucai.pro/
 - Privacy Policy: https://club.xiaojiucai.pro/privacy.html
 - Terms of Service: https://club.xiaojiucai.pro/terms.html
 - Contact: vault@xiaojiucai.pro
 
-## Core Highlights
-- **Utility-Only Membership NFT**: 10,000 max supply on TON blockchain, unlocking pro-level features and custom visual themes across the xiaojiucai.pro DApp matrix without recurring subscriptions.
-- **Tiered Minting Curve**: Dynamic on-chain pricing (currently 20 TON, increasing 2% every 50 mints up to 10,000 max supply, queried live from the TON smart contract).
-- **Task Airdrop Path**: Users can also earn a free Club Pass NFT by completing verified partner tasks on https://www.xiaojiucai.pro/.
-- **Wallet Integration**: Native XJC Wallet (`vault.xiaojiucai.pro`) `app_auth` SSO signing bridge alongside standard TonConnect wallets and Telegram Mini App support.
+## Core Value
+- **One Card = Lifetime Pass**: A single membership pass permanently unlocks the 10% pro-level features and exclusive visual themes (Gold / Rose Gold editions) across the entire xiaojiucai.pro ecosystem.
+- **No Subscriptions**: Pay once or earn for free—no monthly or annual renewal fees.
+- **Two Ways to Get It**:
+  1. **Free via Partner Tasks**: Complete verified partner tasks on https://www.xiaojiucai.pro/ to receive a free membership airdrop.
+  2. **Direct Mint**: Currently 20 TON (dynamic tiered pricing, limited to 10,000 total passes), verified seamlessly via XJC Wallet (`vault.xiaojiucai.pro`) or compatible wallets.
